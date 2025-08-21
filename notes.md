@@ -1,0 +1,8 @@
+# Dev Notes
+
+## Architecture
+- `movie_storage_sql.py` — data layer: reads/writes movie data via SQLite
+- `movie_actions.py` — business logic: add, delete, update, stats, search
+- `omdb_api.py` — external API layer: fetches movie data from OMDb
+- `website_generator.py` — generates a static HTML page from movie data
+- `active_user.py` — tracks the current user session

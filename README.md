@@ -26,7 +26,7 @@ This app allows users to add movies, rate them, delete entries, search for movie
 1. Clone the repository:
 
    ```bash
-   git clone https://github.com/yourusername/movie_app.git
+   git clone https://github.com/shenzyyshen/movie_app.git
    cd movie_app
 
 

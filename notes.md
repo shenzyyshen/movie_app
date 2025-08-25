@@ -6,3 +6,8 @@
 - `omdb_api.py` — external API layer: fetches movie data from OMDb
 - `website_generator.py` — generates a static HTML page from movie data
 - `active_user.py` — tracks the current user session
+
+## OMDb API
+- Fetches movie title, year, rating, and poster URL from omdbapi.com
+- API key stored in config.py
+- Returns None if movie is not found, caller handles the None case

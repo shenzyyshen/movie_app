@@ -11,3 +11,8 @@
 - Fetches movie title, year, rating, and poster URL from omdbapi.com
 - API key stored in config.py
 - Returns None if movie is not found, caller handles the None case
+
+## SQLite Storage
+- `movie_storage_sql.py` uses SQLAlchemy or sqlite3 to persist movies
+- Each user has their own movie list stored by username
+- Operations: list_movies, add_movie, delete_movie, update_movie

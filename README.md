@@ -29,4 +29,21 @@ This app allows users to add movies, rate them, delete entries, search for movie
    git clone https://github.com/shenzyyshen/movie_app.git
    cd movie_app
 
+2. Add your OMDb API key to `config.py` (get one free at omdbapi.com)
+3. Run: `python main.py`
+
+## Project Structure
+
+```
+movie_app/
+├── main.py                 # Entry point
+├── movie_actions.py        # Business logic (add, delete, stats, search)
+├── movie_storage_sql.py    # SQLite data layer
+├── omdb_api.py             # OMDb API integration
+├── website_generator.py    # Static HTML page generator
+├── active_user.py          # User session management
+├── config.py               # App configuration
+└── _static/                # Generated HTML output
+```
+
 

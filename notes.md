@@ -16,3 +16,8 @@
 - `movie_storage_sql.py` uses SQLAlchemy or sqlite3 to persist movies
 - Each user has their own movie list stored by username
 - Operations: list_movies, add_movie, delete_movie, update_movie
+
+## Website Generator
+- Reads the movie list and fills in an HTML template
+- Generates a personal HTML page per user (e.g. shenny.html)
+- Template uses placeholder tokens replaced with actual movie data

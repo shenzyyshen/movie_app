@@ -21,6 +21,13 @@ This app allows users to add movies, rate them, delete entries, search for movie
 - SQLite (or your chosen database) for storing movie data
 - *(Future plans to integrate Flask for backend routing and API management)*
 
+## Key Learnings
+
+- Separating concerns: data layer, business logic, API, and presentation
+- Fetching and displaying third-party API data (OMDb)
+- Generating static HTML from a Python template
+- Multi-user data isolation with SQLite
+
 ## Setup
 
 1. Clone the repository:
